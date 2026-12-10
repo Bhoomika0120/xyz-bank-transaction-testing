@@ -18,3 +18,13 @@ Both history views displayed bounds of 2026-12-10T17:21:30.109 through 2026-12-1
 The final credit of 78 funded the invalid-input and Reset checks. The invalid attempts added no rows. The final two failures concern usability assumptions: a reason for rejecting an amount and a warning before clearing a funded account. Whether Reset is intended to erase demo data remains a product question. The screenshots show the states before and after. The absence of a prompt was observed during the click.
 
 Network and storage were not inspected in this pass. Visual pagination and independent desktop execution remain open.
+
+## Isolated overdraft check · 10 December 2026
+
+In a separate assistant-run Chrome session, demo account 1006 (Rupee) opened at zero with empty history. A single deposit of 700 established the baseline. Two attempts to withdraw 701 were rejected. History was checked directly after each attempt, before any successful transaction. Both times it contained the same single credit of 700 at 7:52:21 PM. The balance remained 700.
+
+| Baseline | Rejection on repeat attempt | History immediately after repeat |
+|---|---|---|
+| [One credit](../evidence/overdraft/before.jpg) | [Error and balance 700](../evidence/overdraft/repeat-rejected.jpg) | [Same single credit](../evidence/overdraft/repeat-after.jpg) |
+
+The default date bounds matched on both sides. An additional full-day filter check returned an empty view, including the known credit. Reopening restored the credit. The comparison verifies the customer-facing balance and default history. Backend posting remains unverified.

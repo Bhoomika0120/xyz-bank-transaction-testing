@@ -7,7 +7,7 @@ A customer has 700 in a demo account. Withdrawing 701 should leave the balance a
 
 | Check | Observed on account 1006 |
 |---|---|
-| Balance | A deposit of 1,000 and a withdrawal of 300 left 700. The app rejected 701 and accepted exactly 700. |
+| Balance | A deposit of 1,000 and a withdrawal of 300 left 700. The app rejected 701 and accepted exactly 700. A separate before-and-after history check found no visible debit after rejection. |
 | Transaction history | The first view was empty. Reopening it showed all three entries with the same date bounds. |
 | Invalid amounts | Deposit and Withdraw both kept the balance at 78 when given 0 or −1. Neither form explained the rejection. |
 | Reset | One click cleared four transactions and returned the balance to zero. No confirmation appeared. |

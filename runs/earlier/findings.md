@@ -105,9 +105,9 @@
 **Workaround** — Use the balance and transaction history to verify rejection.
 
 
-## BT-F05 — Reset beside the date filters clears the account without confirmation
+## BT-F05 — Reset beside the date filters clears visible history and sets the displayed balance to zero without confirmation
 
-**Severity** — Medium. Product intent unconfirmed. A reset may be intentional in this practice app. The risk is clearing a funded demo account without warning.
+**Severity** — Medium. Product intent unconfirmed. A reset may be intentional in this practice app. A user trying to clear a date filter can unintentionally reset the displayed transactions and balance. Persistence in backend storage was not tested.
 
 **Priority** — P1
 

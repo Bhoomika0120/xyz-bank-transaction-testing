@@ -19,6 +19,7 @@ There is no product specification. I therefore write down the behaviour I expect
 | A3 | A zero or negative amount is refused with a message that it must be positive. |
 | A4 | An action that erases account data warns the user first and lets them cancel. |
 | A5 | The history lists every posted transaction on first opening, and its date filter and sorting behave as labelled. |
+| A7 | Fraction support is unspecified for each demo currency. Check the actual posting and balance if accepted, or feedback and unchanged account state if refused. |
 | A6 | Balances and history survive switching account, refreshing and logging in again. |
 
 A3 and A4 are usability expectations I chose myself, not facts from a spec. A case that fails only against A3 or A4 is reported as a failure against an assumed requirement, and the bug report says so.
@@ -36,7 +37,7 @@ A3 and A4 are usability expectations I chose myself, not facts from a spec. A ca
 
 Use the case sheet in sequence. Keep a dated copy of the expected results before the first action. Record the actual account and opening balance, then the result and evidence for each case.
 
-Run BT-01 through BT-04b together. For the input cases, fund the account as shown in the sheet. For the history controls, restore the two-row view after filtering and before sorting. Test paging before Reset. If extra deposits are needed to reach another page, use the resulting balance when testing Reset.
+Run BT-01 through BT-04b together. W and D cases can run individually. Use a fresh profile or an unused demo account of the same currency and seed the stated balance. Capture its history before submitting. If setup fails, record Blocked, preserve the evidence, and prepare an independent account for the next case. For UI checks, recreate the listed history when needed: a deposit of 20 followed by a withdrawal of 7 gives two rows and a balance of 13. Confirm all prerequisites before assigning a verdict. For the history controls, restore the two-row view after filtering and before sorting. Test paging before Reset. If extra deposits are needed to reach another page, use the resulting balance when testing Reset.
 
 For history timing, start each trial with a fresh empty account. Alternate opening history at normal working speed and waiting ten seconds. Record the measured wait, both field values and the first and reopened row counts. For diagnostics, inspect Network and local/session storage before and after opening history. Record observable changes and keep causal explanations separate.
 

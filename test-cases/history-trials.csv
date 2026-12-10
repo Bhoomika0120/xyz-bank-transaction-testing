@@ -1,0 +1,7 @@
+Trial,"Account (fresh, empty history)",Customer,Planned wait after success,"Actual wait (seconds, stopwatch)",Rows on first opening,Rows on reopening,Date from (full value),Date to (full value),Evidence,Notes
+1,,,None,,,,,,,
+2,,,10 seconds,,,,,,,
+3,,,None,,,,,,,
+4,,,10 seconds,,,,,,,
+5,,,None,,,,,,,
+6,,,10 seconds,,,,,,,

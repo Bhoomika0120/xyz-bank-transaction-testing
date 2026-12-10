@@ -1,0 +1,8 @@
+Account,Delay after verified success (ms),Rows on first opening,Rows on reopening,Default from,Default to,Evidence
+1005,Unmeasured,0,3,2026-12-10T12:19:06.687,2026-12-10T12:19:10.705,evidence/BT-04b_history_first_view_empty.png
+1007,0,3,3,2026-12-10T12:19:27.699,2026-12-10T12:19:30.966,evidence/trial_1007_first.png
+1008,10005,3,3,2026-12-10T12:19:32.931,2026-12-10T12:19:35.247,evidence/trial_1008_first.png
+1009,0,0,0,2026-12-10T12:19:49.262,2026-12-10T12:19:51.728,evidence/trial_1009_first.png
+1010,10005,3,3,2026-12-10T12:19:57.542,2026-12-10T12:20:00.775,evidence/trial_1010_first.png
+1011,0,3,3,2026-12-10T12:20:13.771,2026-12-10T12:20:15.989,evidence/trial_1011_first.png
+1012,10010,3,3,2026-12-10T12:20:18.906,2026-12-10T12:20:21.12,evidence/trial_1012_first.png

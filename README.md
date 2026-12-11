@@ -41,10 +41,6 @@ Manual testing of deposits, withdrawals, transaction history and reset on the pu
 - [Bug reports](bugs/bug-reports.md)
 - [Screenshots](evidence/)
 
-## Screenshot
-
-![Transaction history](evidence/retest/BT-04b-reopen.jpg)
-
 *All accounts and amounts are simulated.*
 
 [Retest results and screenshots](docs/retest.md) · [28 test cases](test-cases/transaction-test-cases.csv) · [Test plan](docs/test-plan.md) · [Earlier results](runs/earlier/results.csv)

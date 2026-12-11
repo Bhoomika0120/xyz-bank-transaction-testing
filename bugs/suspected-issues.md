@@ -10,11 +10,11 @@ Issues I found while testing deposits, withdrawals, history and reset. They are 
 
 ## Evidence
 
-- [Deposit zero](../D1.jpg)
-- [Deposit negative](../D2.jpg)
-- [Withdrawal zero](../W1.jpg)
-- [Withdrawal negative](../W2.jpg)
-- [History empty on first view](../H1.jpg)
-- [History entries after reopening](../H2.jpg)
+- [Deposit zero](../evidence/retest/D1.jpg)
+- [Deposit negative](../evidence/retest/D2.jpg)
+- [Withdrawal zero](../evidence/retest/W1.jpg)
+- [Withdrawal negative](../evidence/retest/W2.jpg)
+- [History empty on first view](../evidence/retest/H1.jpg)
+- [History entries after reopening](../evidence/retest/H2.jpg)
 
 · [Original reports and additional UI observations](../runs/earlier/findings.md)

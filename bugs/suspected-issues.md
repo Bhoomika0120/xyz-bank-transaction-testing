@@ -12,4 +12,4 @@ Issues I found while testing deposits, withdrawals and reset. They are based on 
 - [Negative withdrawal](../evidence/05-negative-withdrawal.png)
 - [Zero deposit](../evidence/06-zero-deposit.png)
 
-[Retest evidence](../docs/retest.md) · [Original reports and additional UI observations](../runs/earlier/findings.md)
+[Test evidence](../docs/retest.md) · [Original reports and additional UI observations](../runs/earlier/findings.md)

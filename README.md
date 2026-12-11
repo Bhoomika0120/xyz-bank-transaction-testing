@@ -26,7 +26,7 @@ Manual testing of deposits, withdrawals, transaction history and reset on the pu
 | 3 | View history, then reopen it | Only successful transactions are listed and remain after reopening | 1,000 credit and 300 debit listed, no 701 entry, entries remained | ✅ Pass |
 | 4 | Deposit or withdraw 0 or -1 | Rejected with a validation message | Balance unchanged, no message | ❌ Fail |
 | 5 | Reset transaction history | Asks for confirmation first | No confirmation, balance went to zero | ❌ Fail |
-| 6 | Withdraw exactly 700 | Balance is 0, debit appears in history | - | ⏸️ Not run |
+| 6 | Withdraw exactly 700 | Balance is 0, debit appears in history | Balance is 0, debit appears in history | ✅ Pass |
 
 > **Note:** The expected results for scenarios 4 and 5 are my usability expectations, not documented requirements of the app.
 

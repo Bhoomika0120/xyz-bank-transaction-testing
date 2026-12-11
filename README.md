@@ -3,9 +3,8 @@
 Manual testing of deposits, withdrawals, transaction history and reset on the public [XYZ Bank practice app](https://www.globalsqa.com/angularJs-protractor/BankingProject/).
 
 ![Manual Testing](https://img.shields.io/badge/Testing-Manual-blue)
-![Passed](https://img.shields.io/badge/Passed-3-brightgreen)
+![Passed](https://img.shields.io/badge/Passed-4-brightgreen)
 ![Failed](https://img.shields.io/badge/Failed-2-red)
-![Not Run](https://img.shields.io/badge/Not%20run-1-lightgrey)
 
 ## Test environment
 

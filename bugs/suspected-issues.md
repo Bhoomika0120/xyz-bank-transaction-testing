@@ -17,4 +17,3 @@ Issues I found while testing deposits, withdrawals, history and reset. They are 
 - [History empty on first view](../evidence/retest/H1.jpg)
 - [History entries after reopening](../evidence/retest/H2.jpg)
 
-· [Original reports and additional UI observations](../runs/earlier/findings.md)

@@ -43,12 +43,10 @@ Manual testing of deposits, withdrawals, transaction history and reset on the pu
 
 ## Screenshot
 
-![Transaction history](evidence/04-transaction-history.png)
+![Transaction history](evidence/retest/BT-04b-reopen.jpg)
 
 *All accounts and amounts are simulated.*
 
-[Retest results and screenshots](docs/retest.md) · [28 desktop test cases](test-cases/transaction-test-cases.csv) · [Test plan](docs/test-plan.md) · [Earlier results](runs/earlier/results.csv)
-
-The results above come from an assistant-run review of the public practice app. The desktop sheet is available for an independent run. All accounts and amounts are simulated.
+[Retest results and screenshots](docs/retest.md) · [28 test cases](test-cases/transaction-test-cases.csv) · [Test plan](docs/test-plan.md) · [Earlier results](runs/earlier/results.csv)
 
 ![History after reopening, showing one credit and two debits](evidence/retest/BT-04b-reopen.jpg)

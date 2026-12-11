@@ -11,9 +11,9 @@ Manual testing of deposits, withdrawals, transaction history and reset on the pu
 | Item | Details |
 |---|---|
 | Tester | Bhoomika K |
-| Browser | Microsoft Edge |
+| Browser | Google Chrome |
 | Operating system | Windows |
-| Test date | 11 December 2026 |
+| Test date | 10 December 2026 |
 | Test user | Harry Potter (demo accounts) |
 
 ## Test results

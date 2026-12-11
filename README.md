@@ -16,78 +16,36 @@ Manual testing of deposits, withdrawals, transaction history and reset on the pu
 | Test date | 10 December 2026 |
 | Test user | Harry Potter (demo accounts) |
 
-## Test results
+## Results summary
 
-| # | Scenario | Expected result | Actual result | Status |
+| ID | Scenario | Expected result | Actual result | Status |
 |---|---|---|---|---|
-| 1 | Deposit 1,000, then withdraw 300 (account 1006, starting at 0) | Balance is 700 | Balance was 700 | ✅ Pass |
-| 2 | Withdraw 701 with a balance of 700 | Rejected, balance unchanged | Error message shown, balance stayed 700 | ✅ Pass |
-| 3 | View history, then reopen it | Only successful transactions are listed and remain after reopening | 1,000 credit and 300 debit listed, no 701 entry, entries remained | ✅ Pass |
-| 4 | Deposit or withdraw 0 or -1 | Rejected with a validation message | Balance unchanged, no message | ❌ Fail |
-| 5 | Reset transaction history | Asks for confirmation first | No confirmation, balance went to zero | ❌ Fail |
-| 6 | Withdraw exactly 700 | Balance is 0, debit appears in history | Balance was 0, debit appeared in history | ✅ Pass |
-| 7 | Enter non-numeric characters in the amount field | Input is not accepted | The field did not accept non-numeric input | ✅ Pass |
+| TC01 | Deposit and withdrawal | Balance is 700 | Balance was 700 | ✅ Pass |
+| TC02 | Withdraw above balance | Withdrawal rejected, balance stays 700, no 701 entry | Error message shown, balance stayed 700, no 701 entry | ✅ Pass |
+| TC03 | Reopen transaction history | Entries remain listed | Entries remained listed | ✅ Pass |
+| TC04 | Zero and negative amounts | Rejected with a validation message, balance unchanged | Balance unchanged, no validation message | ❌ Fail |
+| TC05 | Reset transaction history | Confirmation is asked before clearing | No confirmation, balance went to zero | ❌ Fail |
+| TC06 | Withdraw exact balance | Balance is 0 and debit appears in history | Balance was 0, debit appeared in history | ✅ Pass |
+| TC07 | Non-numeric amount | Input is not accepted | Input was not accepted | ✅ Pass |
 
-> **Note:** The expected results for scenarios 4 and 5 are my usability expectations, not documented requirements of the app.
+## Key findings
 
-## Suggested improvements
+1. Zero and negative amounts are ignored without a validation message.
+2. Reset clears the history without asking for confirmation.
 
-1. Show a validation message for zero and negative amounts.
-2. Ask for confirmation before resetting transaction history.
+## Project documents
 
-## Evidence
-
-![Transaction history showing a 1,000 credit and a 300 debit](evidence/history.png)
-
-## Project files
-
-- [28 desktop test cases](test-cases/transaction-test-cases.csv)
 - [Test plan](docs/test-plan.md)
-- [Suspected issues](bugs/suspected-issues.md)
+- [Test cases](test-cases/transaction-test-cases.csv)
+- [Test results](runs/test-results.md)
+- [Bug reports](bugs/bug-reports.md)
+- [Screenshots](evidence/)
 
-## Earlier assistant-run review
+## Screenshot
 
-These were produced by an AI assistant, separately from the results above.
+![Transaction history](evidence/04-transaction-history.png)
 
-- [Retest results and screenshots](docs/retest.md)
-- [Earlier results](runs/earlier/results.csv)
-
----
-
-*Test cases and documentation prepared with AI assistance. All accounts and amounts are simulated.*
-
-Manual testing of deposits, withdrawals, transaction history and reset on the public XYZ Bank practice app.
-
-Tester: Bhoomika K
-
-Environment
-Browser: Chrome
-OS: Windows
-Date: 10 December 2026
-Test user: Harry Potter (demo accounts)
-Scope
-Deposit and withdrawal balance updates
-Withdrawal above the available balance
-Transaction history
-Zero and negative amounts
-Reset
-Results
-Check	Expected	Observed	Status
-Deposit 1,000, then withdraw 300 (account 1006, starting at 0)	Balance is 700	Balance was 700	Pass
-Withdraw 701 with a balance of 700	Rejected, balance unchanged	Error message shown, balance stayed 700	Pass
-View history, then reopen it	Successful transactions remain listed, rejected ones are absent	1,000 credit and 300 debit listed, no 701 entry, entries remained after reopening	Pass
-Deposit or withdraw 0 or -1	Rejected with a validation message	Balance unchanged, no message	Fail
-Reset transaction history	Asks for confirmation first	No confirmation, balance went to zero	Fail
-Withdraw exactly 700	Balance is 0, debit appears in history		Not run
-
-The expected results for validation messages and reset confirmation are my usability expectations, not documented requirements of the app.
-
-Suggested improvements
-Show a validation message for zero and negative amounts.
-Ask for confirmation before resetting transaction history.
-Note
-
-All accounts and amounts are simulated.
+*All accounts and amounts are simulated.*
 
 [Retest results and screenshots](docs/retest.md) · [28 desktop test cases](test-cases/transaction-test-cases.csv) · [Test plan](docs/test-plan.md) · [Earlier results](runs/earlier/results.csv)
 

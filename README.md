@@ -1,19 +1,24 @@
-# XYZ Bank transaction testing
+# XYZ Bank | Transaction testing
+
 **Bhoomika K · Manual QA portfolio**
 
-A customer has 700 in a demo account. Withdrawing 701 should leave the balance alone. Withdrawing 700 should leave a zero balance and a debit in history. This project follows both actions, then checks what happens when the customer filters or resets that history.
+Can a customer trust the balance after a withdrawal fails? This case study follows a deposit through withdrawal, rejection and reconciliation against the transaction history of the [XYZ Bank practice application](https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login). All accounts and funds are simulated.
 
-## What the retest found
+## Results at a glance
 
-| Check | Observed on account 1006 |
-|---|---|
-| Balance | A deposit of 1,000 and a withdrawal of 300 left 700. The app rejected 701 and accepted exactly 700. |
-| Transaction history | The first view was empty. Reopening it showed all three entries with the same date bounds. |
-| Invalid amounts | Deposit and Withdraw both kept the balance at 78 when given 0 or −1. Neither form explained the rejection. |
-| Reset | One click cleared four transactions and returned the balance to zero. No confirmation appeared. |
+| Execution | Coverage | Outcome |
+|---|---|---|
+| [11 December transaction walkthrough](runs/2026-12-11.md) | Four balance checks, history reconciliation and date sorting on account 1005 | All four balances matched. The three accepted transactions appeared on first opening. Both sort directions worked. |
+| [10 December targeted retest](docs/retest.md) | Ten checks on account 1006 | Four passes and six failures against the stated expectations. The six failures map to three findings. |
+| [Earlier execution](runs/earlier/results.csv) | 28 recorded cases | 19 passes, one gesture-only pass, six failures, one observation and one partial result. |
 
-[Retest results and screenshots](docs/retest.md) · [28 desktop test cases](test-cases/transaction-test-cases.csv) · [Test plan](docs/test-plan.md) · [Earlier results](runs/earlier/results.csv)
+The strongest finding is intermittent. The history opened empty on account 1006 and showed the posted entries on reopening. On 11 December, account 1005 showed the new entries immediately alongside older entries. The accounts had different histories, so the second result does not establish a fix.
 
-The results above come from an assistant-run review of the public practice app. The desktop sheet is available for an independent run. All accounts and amounts are simulated.
+## Project materials
 
-![History after reopening, showing one credit and two debits](evidence/retest/BT-04b-reopen.jpg)
+- [Test plan](docs/test-plan.md) — scope, risk, assumptions and test techniques.
+- [28 reusable test cases](test-cases/transaction-test-cases.csv) — inputs, preconditions and expected results for a fresh run.
+- [Issue index](bugs/suspected-issues.md) — severity, priority and supporting evidence.
+- [Presentation walkthrough](docs/presentation.md) — a three-minute explanation with a ledger example.
+
+The execution records document assistant-operated browser sessions. The reusable case sheet is blank for a personal rerun.
